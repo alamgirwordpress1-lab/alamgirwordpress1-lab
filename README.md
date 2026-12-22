@@ -1,16 +1,18 @@
-## Hi there 👋
+## Md Alamgir Hossen — Founder, SoftVolt AI
 
-<!--
-**alamgirwordpress1-lab/alamgirwordpress1-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build websites, SEO systems and AI tools at [SoftVolt AI](https://www.softvoltai.com/), working with agencies and business owners in the US, UK, Canada, Australia and Europe. We have 15 live builds and focus on fast, maintainable WordPress and headless work.
 
-Here are some ideas to get you started:
+### What we do
+- [White-label WordPress development at SoftVolt AI](https://www.softvoltai.com/services/white-label-wordpress-development)
+- [White-label SEO support](https://www.softvoltai.com/services/white-label-seo-services)
+- [WooCommerce development](https://www.softvoltai.com/services/woocommerce-development)
+- [Next.js headless development](https://www.softvoltai.com/services/white-label-nextjs-development)
+- [Website maintenance plans](https://www.softvoltai.com/services/website-maintenance)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Products we build
+- [SoftVolt AI Voice Agent](https://www.softvoltai.com/products/softvolt-ai-voice-agent) — a free WordPress voice assistant plugin (Pro $10/mo, 31 languages)
+- [NexWordX](https://www.softvoltai.com/products/nexwordx) — a free headless page builder for WordPress
+- [AI GuardWall](https://www.softvoltai.com/products/softvoltai-bodyguard) — WordPress malware scanning with AI explanations
+- [AI Virtual Try-On for WooCommerce](https://www.softvoltai.com/products/woocommerce-virtual-try-on)
+
+Contact: hello@softvoltai.com
